@@ -1,0 +1,5 @@
+data/
+results/
+logs/
+.current_run
+*.tar.gz
